@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to L'Aroma Espresso - An artisanal café offering premium single-origin specialty coffees, freshly baked house pastries, and a cozy atmosphere in the heart of the city.">
+  <title>L'Aroma Espresso | Premium Artisanal Café & Roastery</title>
+  
+  <!-- Open Graph / SEO Social Metadata -->
+  <meta property="og:title" content="L'Aroma Espresso | Premium Artisanal Café">
+  <meta property="og:description" content="Experience masterfully roasted single-origin coffees and hand-crafted pastries in a cozy, modern setting.">
+  <meta property="og:image" content="assets/images/cafe_hero.png">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Top Glassmorphic Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo" id="nav-logo">
+        <span class="logo-icon"><i class="fa-solid fa-mug-hot"></i></span>
+        <span class="logo-text">L'Aroma</span>
+      </a>
+      
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">Our Story</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-primary cta-btn" id="open-reserve-btn">
+          <span>Book a Table</span>
+          <i class="fa-solid fa-calendar-days"></i>
+        </button>
+        
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay Menu -->
+  <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+    <nav class="mobile-nav-links">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">Our Story</a>
+      <a href="#menu" class="mobile-link">Menu</a>
+      <a href="#gallery" class="mobile-link">Gallery</a>
+      <a href="#testimonials" class="mobile-link">Reviews</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <button class="btn btn-primary cta-btn mobile-cta" id="mobile-reserve-btn">Book a Table</button>
+    </nav>
+  </div>
+
+  <main>
+    
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="hero-background" style="background-image: linear-gradient(rgba(15, 11, 8, 0.75), rgba(15, 11, 8, 0.85)), url('assets/images/cafe_hero.png');"></div>
+      <div class="hero-content container">
+        <span class="hero-subtitle scroll-reveal">Artisanal & Roasted In-House</span>
+        <h1 class="hero-title scroll-reveal">Crafting Moments,<br>One Brew at a Time</h1>
+        <p class="hero-description scroll-reveal">Welcome to L'Aroma Espresso, where specialty organic beans meet precise, masterful brewing and a cozy, sunlit sanctuary for creators and coffee lovers alike.</p>
+        <div class="hero-actions scroll-reveal">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <a href="#about" class="btn btn-outline">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator">
+        <span class="scroll-text">Scroll Down</span>
+        <div class="scroll-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section-padding" id="about">
+      <div class="container grid-2">
+        <div class="about-info scroll-reveal">
+          <div class="section-tag">Since 2018</div>
+          <h2 class="section-title">The Artistry Behind Every Cup</h2>
+          <p class="section-desc">At L'Aroma Espresso, coffee is more than just a morning ritual; it is a meticulous craft. We source our coffee beans directly from fair-trade, organic cooperatives in Colombia, Ethiopia, and Sumatra.</p>
+          
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-seedling"></i></div>
+              <div class="feature-text">
+                <h3>100% Organic Specialty Beans</h3>
+                <p>Meticulously hand-picked and sustainably grown without pesticides.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-fire"></i></div>
+              <div class="feature-text">
+                <h3>Micro-Batch In-House Roasting</h3>
+                <p>Roasted in small quantities to preserve the distinct origin profile of each bean.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-quote">
+            <p>"We don't just brew coffee. We roast stories, capture aromas, and construct cozy spaces for our neighborhood."</p>
+            <span class="quote-author">- Matteo Moretti, Master Roaster</span>
+          </div>
+        </div>
+        
+        <div class="about-image-wrapper scroll-reveal">
+          <div class="image-border-deco"></div>
+          <img src="assets/images/latte_art.png" alt="Lavender honey latte art by L'Aroma barista" class="about-img">
+          <div class="floating-badge">
+            <span class="badge-number">4.9</span>
+            <span class="badge-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </span>
+            <span class="badge-text">Google Rated</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Section -->
+    <section class="menu-section section-padding" id="menu">
+      <div class="container">
+        <div class="section-header text-center scroll-reveal">
+          <div class="section-tag">Crafted Delights</div>
+          <h2 class="section-title">Explore Our Menu</h2>
+          <p class="section-desc">Indulge in our carefully selected single-origin espresso drinks, specialty custom teas, and warm pastries baked fresh every single morning by our in-house pastry chef.</p>
+        </div>
+
+        <!-- Menu Tabs -->
+        <div class="menu-tabs scroll-reveal">
+          <button class="tab-btn active" data-tab="brews">Brews & Lattes</button>
+          <button class="tab-btn" data-tab="bakery">Bakery & Pastries</button>
+          <button class="tab-btn" data-tab="signature">Signature Specials</button>
+        </div>
+
+        <!-- Menu Container -->
+        <div class="menu-container scroll-reveal">
+          
+          <!-- Brews Category -->
+          <div class="menu-category-pane active" id="tab-brews">
+            <div class="menu-grid">
+              
+              <!-- Item 1 -->
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-header">
+                    <h3 class="menu-item-title">Single-Origin Pour Over</h3>
+                    <span class="menu-item-price">$5.25</span>
+                  </div>
+                  <p class="menu-item-desc">Light-bodied filter coffee highlighting delicate floral and bright citrus notes from Sidamo, Ethiopia.</p>
+                  <span class="item-tag tag-organic">Organic</span>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-header">
+                    <h3 class="menu-item-title">Velvet Flat White</h3>
+                    <span class="menu-item-price">$4.50</span>
+                  </div>
+                  <p class="menu-item-desc">Double ristretto shot with micro-foamed organic whole milk, serving a perfectly sweet, creamy balance.</p>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-header">
+                    <h3 class="menu-item-title">Lavender Honey Latte</h3>
+                    <span class="menu-item-price">$5.75</span>
+                  </div>
+                  <p class="menu-item-desc">Our organic signature espresso infused with natural local lavender syrup and sweet raw mountain honey.</p>
+                  <span class="item-tag tag-popular">Popular</span>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-header">
+                    <h3 class="menu-item-title">Smoked Sea Salt Mocha</h3>
+                    <span class="menu-item-price">$6.00</span>
+                  </div>
+                  <p class="menu-item-desc">Rich 70% dark Belgian chocolate blended with espresso, steamed milk, and a dusting of smoked Maldon salt.</p>
+                </div>
+              </div>
+
+              <!-- Item 5 -->
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-header">
+                    <h3 class="menu-item-title">Double Espresso</h3>
+                    <span class="menu-item-price">$3.75</span>
+                  </div>
+                  <p class="menu-item-desc">A heavy-bodied shot of our house espresso blend with notes of roasted hazelnut and dark molasses.</p>
+                </div>
+              </div>
+
+              <!-- Item 6 -->
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-header">
+                    <h3 class="menu-item-title">Classic Cold Brew</h3>
+                    <span class="menu-item-price">$4.75</span>
+                  </div>
+                  <p class="menu-item-desc">Slow steeped for 18 hours in cold purified water, presenting a low-acid, velvety smooth iced caffeine kick.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Bakery Category -->
+          <div class="menu-category-pane" id="tab-bakery">
+            <div class="menu-grid menu-grid-with-feature">
+              
+              <!-- Featured Pastry Image Card -->
+              <div class="menu-feature-card">
+                <div class="feature-card-img" style="background-image: url('assets/images/pastries.png');">
+                  <span class="feature-badge">Baked Daily at 5:00 AM</span>
+                </div>
+                <div class="feature-card-content">
+                  <h3>Pistachio Croissant</h3>
+                  <p>Our famous multi-layered butter croissant filled with a sweet, homemade organic Sicilian pistachio paste and topped with toasted pistachio flakes.</p>
+                  <span class="feature-price">$6.50</span>
+                </div>
+              </div>
+
+              <div class="menu-items-sublist">
+                <!-- Item 1 -->
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h3 class="menu-item-title">Almond Pain au Chocolat</h3>
+                      <span class="menu-item-price">$5.50</span>
+                    </div>
+                    <p class="menu-item-desc">Double-baked dark chocolate croissant topped with sweet almond frangipane cream and sliced almonds.</p>
+                    <span class="item-tag tag-new">New</span>
+                  </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h3 class="menu-item-title">Wild Blueberry & Lemon Scone</h3>
+                      <span class="menu-item-price">$4.25</span>
+                    </div>
+                    <p class="menu-item-desc">Crumbly, butter-rich scone packed with wild organic berries and coated in a tangy fresh lemon glaze.</p>
+                  </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h3 class="menu-item-title">Vegan Avocado Toast</h3>
+                      <span class="menu-item-price">$8.50</span>
+                    </div>
+                    <p class="menu-item-desc">Creamy mashed Hass avocados, organic cherry tomatoes, radishes, chili flakes, on toasted local sourdough.</p>
+                  </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="menu-item">
+                  <div class="menu-item-info">
+                    <div class="menu-item-header">
+                      <h3 class="menu-item-title">Cinnamon Morning Bun</h3>
+                      <span class="menu-item-price">$4.75</span>
+                    </div>
+                    <p class="menu-item-desc">Flaky laminated croissant dough rolled with cinnamon sugar and topped with orange-infused cream glaze.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Signature Specials Category -->
+          <div class="menu-category-pane" id="tab-signature">
+            <div class="menu-grid">
+              
+              <!-- Item 1 -->
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-header">
+                    <h3 class="menu-item-title">Cardamom Rose Iced Latte</h3>
+                    <span class="menu-item-price">$6.25</span>
+                  </div>
+                  <p class="menu-item-desc">Espresso shaken over ice with ground cardamom, subtle organic rosewater, oat milk, and edible dried rose petals.</p>
+                  <span class="item-tag tag-popular">Signature</span>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-header">
+                    <h3 class="menu-item-title">Smoked Cedarwood Cappuccino</h3>
+                    <span class="menu-item-price">$6.00</span>
+                  </div>
+                  <p class="menu-item-desc">Traditional cappuccino infused with food-grade cedarwood smoke and sweetened with maple syrup.</p>
+                  <span class="item-tag tag-new">Rare</span>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-header">
+                    <h3 class="menu-item-title">Espresso Tonic Botanical</h3>
+                    <span class="menu-item-price">$5.50</span>
+                  </div>
+                  <p class="menu-item-desc">Chilled high-grade tonic water and a splash of elderflower syrup topped with a floating double-shot of fruity Ethiopian espresso.</p>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <div class="menu-item-header">
+                    <h3 class="menu-item-title">Warm Honey Drizzle Affogato</h3>
+                    <span class="menu-item-price">$6.50</span>
+                  </div>
+                  <p class="menu-item-desc">A scoop of organic Madagascar vanilla bean gelato slowly drowned in hot ristretto and drizzled with hot honey.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Gallery Section -->
+    <section class="gallery-section section-padding" id="gallery">
+      <div class="container">
+        <div class="section-header text-center scroll-reveal">
+          <div class="section-tag">Cozy Spaces</div>
+          <h2 class="section-title">The L'Aroma Vibe</h2>
+          <p class="section-desc">Take a peek inside our cozy brick roastery and plant-filled seating corners. The perfect space to work, read, catch up, or simply daydream.</p>
+        </div>
+
+        <div class="gallery-grid scroll-reveal">
+          <div class="gallery-item item-large">
+            <img src="assets/images/cafe_hero.png" alt="Cozy cafe lounge with sunlight" class="gallery-img">
+            <div class="gallery-overlay">
+              <span class="overlay-title">The Main Hall</span>
+              <span class="overlay-subtitle">Bathed in Warm Sunlight</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="assets/images/latte_art.png" alt="Pouring latte art" class="gallery-img">
+            <div class="gallery-overlay">
+              <span class="overlay-title">Perfect Pours</span>
+              <span class="overlay-subtitle">Barista Crafts</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="assets/images/pastries.png" alt="Fresh baked pastries" class="gallery-img">
+            <div class="gallery-overlay">
+              <span class="overlay-title">Pastry Counter</span>
+              <span class="overlay-subtitle">Baked Daily</span>
+            </div>
+          </div>
+          <div class="gallery-item item-wide">
+            <div class="gallery-cta-tile">
+              <h3>Join Us for Coffee</h3>
+              <p>Experience the atmosphere in person. Free high-speed Wi-Fi, cozy reading corners, and charging ports at every table.</p>
+              <a href="#contact" class="btn btn-outline">Find Us on Map</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Slider Section -->
+    <section class="testimonials-section section-padding" id="testimonials">
+      <div class="testimonials-background-deco"></div>
+      <div class="container scroll-reveal">
+        <div class="section-header text-center">
+          <div class="section-tag">Guest Reviews</div>
+          <h2 class="section-title">What Our Patrons Say</h2>
+        </div>
+
+        <div class="carousel-container">
+          <div class="testimonials-carousel" id="testimonials-carousel">
+            
+            <!-- Slide 1 -->
+            <div class="testimonial-slide active">
+              <div class="testimonial-rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-quote">"L'Aroma Espresso has quickly become my second home. The lavender honey latte is absolutely heavenly, and the sunlight in the morning creates the perfect inspiring work setup. Best croissants in the city!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fa-solid fa-user-circle"></i></div>
+                <div class="author-details">
+                  <h4>Sophia Lin</h4>
+                  <span>UX Designer & regular guest</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-quote">"The quality of their single-origin coffee is incomparable. You can taste the complex notes of berry and citrus in the pour-over. I also respect their direct trade model and sustainable bean sourcing."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fa-solid fa-user-circle"></i></div>
+                <div class="author-details">
+                  <h4>Marcus Vance</h4>
+                  <span>Specialty Coffee Roaster</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-quote">"A perfect neighborhood sanctuary. The baristas are friendly, knowledgeable, and treat coffee brewing like fine chemistry. Do not skip the pistachio croissant, it is unbelievably flakey!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fa-solid fa-user-circle"></i></div>
+                <div class="author-details">
+                  <h4>Elena Rostova</h4>
+                  <span>Author & Poet</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Carousel Controls -->
+          <div class="carousel-nav">
+            <button class="carousel-control-btn prev-btn" id="carousel-prev" aria-label="Previous Review">
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+            <div class="carousel-dots" id="carousel-dots">
+              <span class="dot active" data-index="0"></span>
+              <span class="dot" data-index="1"></span>
+              <span class="dot" data-index="2"></span>
+            </div>
+            <button class="carousel-control-btn next-btn" id="carousel-next" aria-label="Next Review">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact & Find Us Section -->
+    <section class="contact-section section-padding" id="contact">
+      <div class="container grid-2">
+        
+        <!-- Info Column -->
+        <div class="contact-info scroll-reveal">
+          <div class="section-tag">Drop By</div>
+          <h2 class="section-title">Visit Our Roastery</h2>
+          <p class="section-desc">We are located in the historic arts district. Come sit, read, enjoy fresh roasts, or grab your favorite brew to go.</p>
+          
+          <div class="contact-cards">
+            <!-- Location -->
+            <div class="contact-card">
+              <div class="card-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="card-text">
+                <h3>Our Location</h3>
+                <p>482 Craft Lane, Arts District, City Center</p>
+              </div>
+            </div>
+            
+            <!-- Hours -->
+            <div class="contact-card">
+              <div class="card-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="card-text">
+                <h3>Opening Hours</h3>
+                <p>Monday - Friday: 7:00 AM - 6:00 PM</p>
+                <p>Saturday - Sunday: 8:00 AM - 5:00 PM</p>
+              </div>
+            </div>
+
+            <!-- Get in touch -->
+            <div class="contact-card">
+              <div class="card-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="card-text">
+                <h3>Get in Touch</h3>
+                <p>Phone: (555) 392-8821</p>
+                <p>Email: hello@laromaespresso.com</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links-container">
+            <h4>Follow Our Journey</h4>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+              <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Newsletter & Message Form -->
+        <div class="contact-form-container scroll-reveal">
+          <div class="form-wrapper">
+            <h3>Subscribe & Get 10% Off</h3>
+            <p>Join the L'Aroma Coffee Club to receive specialty coffee tips, secret new menu alerts, and a 10% discount on your next visit.</p>
+            
+            <form id="newsletter-form" class="newsletter-form">
+              <div class="form-group-inline">
+                <input type="email" id="news-email" placeholder="Your Email Address" required aria-label="Email address for newsletter">
+                <button type="submit" class="btn btn-primary">Join Club</button>
+              </div>
+              <div id="newsletter-status" class="form-status"></div>
+            </form>
+
+            <div class="form-divider"><span>Or Send Us a Message</span></div>
+
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" placeholder="johndoe@gmail.com" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" rows="4" placeholder="How can we help you today?" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-outline btn-full">Send Message</button>
+              <div id="contact-status" class="form-status"></div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Elegant Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-mug-hot"></i></span>
+          <span class="logo-text">L'Aroma</span>
+        </a>
+        <p>Premium direct-trade coffee beans, roasted in micro-batches, served with fresh locally-sourced pastries in a serene, inspiring space.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#about">Our Story</a>
+        <a href="#menu">Menu Specials</a>
+        <a href="#gallery">Interior Vibe</a>
+      </div>
+      <div class="footer-links">
+        <h3>Legal</h3>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+      <div class="footer-newsletter">
+        <h3>L'Aroma Roastery</h3>
+        <p>&copy; 2026 L'Aroma Espresso Ltd. All rights reserved. Crafted for coffee enthusiasts everywhere.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking/Reservation Modal -->
+  <div class="modal-overlay" id="reserve-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="close-reserve-btn" aria-label="Close Reservation Modal"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="modal-header">
+        <div class="modal-header-icon"><i class="fa-solid fa-mug-hot"></i></div>
+        <h2>Reserve a Table</h2>
+        <p>Book your perfect sunlit spot or a quiet corner to work/read at L'Aroma Espresso. Seats are held for 15 minutes.</p>
+      </div>
+
+      <form id="reservation-form" class="reservation-form">
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="res-name">Your Full Name</label>
+            <input type="text" id="res-name" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="res-email">Email Address</label>
+            <input type="email" id="res-email" placeholder="johndoe@gmail.com" required>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="form-group">
+            <label for="res-date">Select Date</label>
+            <input type="date" id="res-date" required>
+          </div>
+          <div class="form-group">
+            <label for="res-time">Preferred Time</label>
+            <input type="time" id="res-time" min="07:00" max="17:00" required>
+          </div>
+          <div class="form-group">
+            <label for="res-guests">Number of Guests</label>
+            <select id="res-guests" required>
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5+ Guests (Party)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="res-requests">Special Requests (Optional)</label>
+          <textarea id="res-requests" rows="2" placeholder="Sunlit table preferred, high chair for baby, quiet corner..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+        <div id="reservation-status" class="form-status"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript File -->
+  <script src="index.js"></script>
+</body>
+</html>
